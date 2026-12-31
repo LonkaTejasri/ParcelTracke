@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+parceltrack.db
+.env
+venv/
+.venv/
