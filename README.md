@@ -62,3 +62,13 @@ http://localhost:8501
 
 ## Developed By
 Tejasri
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Shipment Tracking
+![Shipment Tracking](screenshots/tracking.png)
+
+### Shipment Management
+![Shipment Management](screenshots/shippments.png)
